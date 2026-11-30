@@ -87,7 +87,9 @@ const hrefQuebrado = hrefs.filter((h) => !sections.includes(h));
 check('Todo href="#T-…" aponta para section existente', hrefQuebrado.length === 0, hrefQuebrado.join(', '));
 const mvpSemTela = mvp.filter((id) => !telasMd.includes(id));
 check('Toda F-NNN do MVP aparece em alguma T-NN (ou não tem interface)', mvpSemTela.length === 0, `sem tela: ${mvpSemTela.join(', ')} (ok se não tem interface)`);
-check('Existe D-NN com o "chegou" da pessoa', /^\|\s*D-\d{2}[^\n]*(chegou|aprov)/im.test(decisoes) && !/~~D-\d{2}~~[^\n]*(chegou|aprov)/i.test(decisoes));
+// Only live rows count: a returned package strikes the old "chegou" (~~D-NN~~) and adds a new one.
+const dVivas = decisoes.split('\n').filter((l) => /^\|\s*D-\d{2}\b/.test(l)).map((l) => l.replace(/~~[^~]*~~/g, ''));
+check('Existe D-NN com o "chegou" da pessoa', dVivas.some((l) => /chegou|aprov/i.test(l)));
 
 // --- iterations and learnings
 const iters = ids(iteracoes, /^##\s*(I-\d{2})\b/gm);

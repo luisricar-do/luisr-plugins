@@ -30,7 +30,8 @@ preencha sozinho para passar.
 - [ ] ⚙️ Todo `href="#T-…"` do protótipo aponta para uma section que existe.
 - [ ] ⚙️ Toda `F-NNN` do MVP com interface tem pelo menos uma `T-NN`.
 - [ ] Cada tela lista os estados que se aplicam (vazio, carregando, erro, sucesso).
-- [ ] ⚙️ Existe `D-NN` com o "chegou" da pessoa e a data.
+- [ ] ⚙️ Existe `D-NN` viva (não riscada) com o "chegou" da pessoa e a data. As riscadas de voltas
+  anteriores não contam.
 
 ## Iterações e aprendizados
 - [ ] ⚙️ `iteracoes.md` tem ao menos a `I-01` (leitura de volta) e uma iteração de protótipo.
