@@ -10,14 +10,14 @@
       "name": "spec-descoberta",
       "source": "./plugins/spec-descoberta",
       "description": "Entrevista, protótipo navegável iterado em versões, aprendizados compilados e pacote spec/ (ou ZIP) antes de qualquer código.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "productivity"
     },
     {
       "name": "spec-build",
       "source": "./plugins/spec-build",
       "description": "Pré-avaliação técnica (Gate 0), scaffold no padrão do método e build fatia a fatia com subagentes e gates de qualidade e segurança.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "development"
     }
   ]

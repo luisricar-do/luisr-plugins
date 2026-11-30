@@ -95,7 +95,8 @@ A prioridade continua sendo uma das três (MVP / depois / fora): a dúvida mora 
 
 `status` anda para a frente, com duas voltas permitidas para `rascunho`: a pessoa reabre um pacote
 `pronto-para-avaliacao` antes da avaliação, ou retoma um `devolvido`. Na volta, a `D-NN` do "chegou"
-fica riscada (`~~D-07~~ superada por I-08`) e as rodadas novas seguem a numeração. Cada passo tem dono:
+fica riscada (`~~D-07~~ superada por I-08`), as rodadas novas seguem a numeração e o novo fechamento
+registra o "chegou" numa `D-NN` nova, viva. Cada passo tem dono:
 
 | Status | Quem põe | Significa |
 |---|---|---|
