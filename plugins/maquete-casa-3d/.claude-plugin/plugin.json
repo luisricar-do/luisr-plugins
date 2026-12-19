@@ -1,0 +1,7 @@
+{
+  "name": "maquete-casa-3d",
+  "version": "0.3.0",
+  "description": "Metodologia para transformar a planta de uma casa numa maquete 3D interativa (Three.js, arquivo único) com acabamentos, móveis, instalações por caminho mínimo, estudo solar e plano de obra agora x depois, auditoria em duas rodadas e anteprojetos complementares calculados por norma e levados para a maquete, publicada como artifact.",
+  "author": { "name": "Luis Ricardo" },
+  "keywords": ["maquete", "casa", "three.js", "instalações", "elétrica", "hidráulica", "solar", "obra"]
+}

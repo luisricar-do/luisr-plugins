@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "luisr-plugins",
-  "description": "Plugins pessoais de Claude Code do Luis Ricardo. Hoje: spec antes do código, da descoberta com protótipo ao build com subagentes e gates.",
+  "description": "Plugins pessoais de Claude Code do Luis Ricardo: spec antes do código (descoberta e build) e maquete 3D de casa com instalações, auditoria e anteprojetos.",
   "owner": {
     "name": "Luis Ricardo"
   },
@@ -19,6 +19,13 @@
       "description": "Pré-avaliação técnica (Gate 0), scaffold no padrão do método e build fatia a fatia com subagentes e gates de qualidade e segurança.",
       "version": "0.2.1",
       "category": "development"
+    },
+    {
+      "name": "maquete-casa-3d",
+      "source": "./plugins/maquete-casa-3d",
+      "description": "Planta de casa vira maquete 3D interativa: acabamentos, móveis, instalações por caminho mínimo, estudo solar, modo Obra, auditoria em duas rodadas e anteprojetos complementares levados para a maquete.",
+      "version": "0.3.0",
+      "category": "productivity"
     }
   ]
 }

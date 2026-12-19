@@ -17,6 +17,7 @@ Marketplace pessoal de plugins de Claude Code. Hoje tem dois plugins para constr
 |---|---|---|---|
 | [`spec-descoberta`](plugins/spec-descoberta) | quem tem a ideia (não técnico) | `descoberta`, `prototipo` | — |
 | [`spec-build`](plugins/spec-build) | avaliador e quem constrói | `pre-avaliacao`, `scaffold`, `build`, `padroes` | `arquiteto`, `dev-backend`, `dev-frontend`, `testador`, `revisor-seguranca`, `revisor-codigo` |
+| [`maquete-casa-3d`](plugins/maquete-casa-3d) | quem vai construir ou reformar uma casa | `maquete-casa`, `instalacoes-caminho-minimo`, `estudo-solar-terreno`, `auditoria-obra`, `anteprojetos-complementares`, `obra-agora-depois` | 4 auditores (planta, elétrica, hidráulica e solo, construtibilidade) e 4 projetistas (hidrossanitário, elétrico, estrutural, piscina) |
 
 O que passa de um para o outro é a pasta `spec/`, definida em [`docs/contrato-spec.md`](docs/contrato-spec.md).
 
@@ -32,6 +33,10 @@ claude plugin install spec-descoberta@luisr-plugins
 
 ```bash
 claude plugin install spec-build@luisr-plugins
+```
+
+```bash
+claude plugin install maquete-casa-3d@luisr-plugins
 ```
 
 O repo é privado: a máquina precisa do `gh` logado na conta `luisricar-do`. Para desenvolver os
